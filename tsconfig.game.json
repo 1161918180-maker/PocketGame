@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmitOnError": true,
+    "skipLibCheck": true,
+    "target": "ES2018",
+    "module": "CommonJS",
+    "lib": [
+      "ES2020",
+      "DOM"
+    ],
+    "rootDir": "PocketCreator",
+    "outDir": "PocketCreator/temp/compiled"
+  },
+  "include": [
+    "PocketCreator/assets/scripts/arcade/**/*.ts",
+    "PocketCreator/platform/**/*.ts"
+  ]
+}

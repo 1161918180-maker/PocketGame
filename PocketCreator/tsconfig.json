@@ -1,0 +1,12 @@
+{
+  "extends": "./temp/tsconfig.cocos.json",
+  "compilerOptions": {
+    "lib": ["ES2020", "DOM"],
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "assets/**/*.ts",
+    "temp/declarations/**/*.ts"
+  ]
+}
